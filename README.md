@@ -51,6 +51,7 @@ The premise is simple: my papers will never outnumber the books, biographies, es
 | 🌍 Travel Map   | County footprint and 3D globe of visited places | [Open](https://rayford295.github.io/rayford-knowledge-atlas/map/)           |
 | 📍 Citation Map | Institutions whose researchers cite my papers   | [Open](https://rayford295.github.io/rayford-knowledge-atlas/map/citations/) |
 | 🍴 Fork Guide   | Make your own atlas                             | [Open](https://rayford295.github.io/rayford-knowledge-atlas/fork.html)      |
+| 📑 Paper Library | Papers I collect and read, by research line     | [Open](https://github.com/rayford295/papers-rayford-selected)               |
 
 | Archive        | Contents                                                                                                                  | Link                                                                                          |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |

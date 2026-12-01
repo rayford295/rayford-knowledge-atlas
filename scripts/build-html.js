@@ -13,7 +13,9 @@ const CORE_LINKS = [
   { key: "advisor", href: "./advisor.html", label: "Advisor" },
   { key: "papers", href: "./papers.html", label: "Papers" },
   { key: "rooms", href: "./rooms.html", label: "Rooms" },
-  { key: "map", href: "./map/", label: "Map" }
+  { key: "map", href: "./map/", label: "Map" },
+  // External: the curated reading library of papers by others, kept in its own repo.
+  { key: "library", href: "https://github.com/rayford295/papers-rayford-selected", label: "Paper Library", external: true }
 ];
 
 // Pages that carry <!-- NAV:START --> / <!-- NAV:END --> markers. Page-specific
@@ -35,7 +37,8 @@ function pageKey(file) {
 function renderNav(currentKey) {
   return CORE_LINKS.map((link) => {
     const current = link.key === currentKey ? ' aria-current="page"' : "";
-    return `        <a href="${link.href}"${current}>${link.label}</a>`;
+    const external = link.external ? ' target="_blank" rel="noopener"' : "";
+    return `        <a href="${link.href}"${current}${external}>${link.label}</a>`;
   }).join("\n");
 }
 

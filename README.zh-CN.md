@@ -51,6 +51,7 @@ Rayford Knowledge Atlas 是我的公开“输入-输出”知识图谱。它把�
 | 🌍 旅行地图  | 到访州的县级足迹图与 3D 地球仪     | [打开](https://rayford295.github.io/rayford-knowledge-atlas/map/)           |
 | 📍 引用地图  | 引用我论文的学者所在机构的世界地图 | [打开](https://rayford295.github.io/rayford-knowledge-atlas/map/citations/) |
 | 🍴 Fork 指南 | 做一个自己的 atlas                 | [打开](https://rayford295.github.io/rayford-knowledge-atlas/fork.html)      |
+| 📑 论文库    | 我收集和精读的论文，按研究方向整理 | [打开](https://github.com/rayford295/papers-rayford-selected)               |
 
 | 归档       | 内容                                                                                                                 | 链接                                                                                        |
 | ---------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
