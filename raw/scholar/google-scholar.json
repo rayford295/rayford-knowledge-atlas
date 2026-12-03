@@ -9,14 +9,14 @@
   "interests": [
     "AI4Science",
     "GeoAI",
-    "Disaster Resilience",
     "Generative AI",
-    "Agentic AI"
+    "Agentic AI",
+    "Disaster Resilience"
   ],
   "metrics": {
     "citations": {
-      "all": 451,
-      "since2019": 437
+      "all": 453,
+      "since2019": 439
     },
     "hIndex": {
       "all": 8,
@@ -53,7 +53,7 @@
       "title": "Surveying attitudinal alignment between large language models vs. humans towards 17 sustainable development goals",
       "authors": "Q Wu, Y Xu, T Xiao, Y Xiao, Y Li, T Wang, Y Zhang, S Zhong, Y Zhang, ...",
       "venue": "arXiv preprint arXiv:2404.13885 , 2024",
-      "citations": 25,
+      "citations": 26,
       "year": 2024
     },
     {
@@ -67,7 +67,7 @@
       "title": "Hyperlocal disaster damage assessment using bi-temporal street-view imagery and pre-trained vision models",
       "authors": "Y Yang, L Zou, B Zhou, D Li, B Lin, J Abedin, M Yang",
       "venue": "Computers, Environment and Urban Systems 121, 102335 , 2025",
-      "citations": 15,
+      "citations": 16,
       "year": 2025
     },
     {
@@ -162,13 +162,13 @@
       "year": 2026
     },
     {
-      "title": "Optimizing HPC Performance for CDC-Based Storage and Reconstruction of High-Resolution Imagery",
-      "authors": "J Kim, Y Yang, A Shakya, J Kelly",
-      "venue": "SC26: The International Conference for High Performance Computing… , 2026",
+      "title": "GeoProbe: layer-wise probing of core geospatial concepts in large language models",
+      "authors": "B Zhou, J Wang, Y Yang, L Zou, Y Kang, X Huang",
+      "venue": "International Journal of Geographical Information Science, 1-27 , 2026",
       "citations": 0,
       "year": 2026
     }
   ],
   "status": "ok",
-  "fetchedAt": "2026-11-24T10:00:13.253Z"
+  "fetchedAt": "2026-12-03T07:38:46.190Z"
 }
