@@ -15,16 +15,16 @@
   ],
   "metrics": {
     "citations": {
-      "all": 464,
-      "since2019": 450
+      "all": 467,
+      "since2019": 453
     },
     "hIndex": {
       "all": 8,
       "since2019": 8
     },
     "i10Index": {
-      "all": 7,
-      "since2019": 7
+      "all": 8,
+      "since2019": 8
     }
   },
   "articles": [
@@ -32,7 +32,7 @@
       "title": "Experiments of federated learning for COVID-19 chest X-ray images",
       "authors": "B Yan, J Wang, J Cheng, Y Zhou, Y Zhang, Y Yang, L Liu, H Zhao, ...",
       "venue": "Advances in Artificial Intelligence and Security: 7th International… , 2021",
-      "citations": 285,
+      "citations": 286,
       "year": 2021
     },
     {
@@ -81,14 +81,14 @@
       "title": "Towards Agentic Urban Digital Twins (AUDiTs): advancing new urban science through Human-AI co-learning agents",
       "authors": "X Ye, W Gong, Y Yang, L Zou, Z Tu, X Huang, Z Li, H Ning, L Wu",
       "venue": "Urban Informatics 5 (1), 9 , 2026",
-      "citations": 9,
+      "citations": 10,
       "year": 2026
     },
     {
-      "title": "Damagearbiter: A clip-enhanced multi-modal arbitration framework for hurricane damage assessment from street-view imagery",
+      "title": "DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery",
       "authors": "Y Yang, L Zou, W Gong, K Fu, Z Li, S Wang, B Zhou, H Cai, H Tian",
       "venue": "arXiv preprint arXiv:2603.14837 , 2026",
-      "citations": 6,
+      "citations": 7,
       "year": 2026
     },
     {
@@ -170,5 +170,5 @@
     }
   ],
   "status": "ok",
-  "fetchedAt": "2026-12-07T22:49:36.808Z"
+  "fetchedAt": "2026-12-15T06:35:11.753Z"
 }
