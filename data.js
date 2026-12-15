@@ -1,5 +1,5 @@
 window.researchMapData = {
-  "generatedAt": "2026-12-15T06:35:13.800Z",
+  "generatedAt": "2026-12-15T07:55:21.226Z",
   "themes": [
     "All",
     "AI Alignment",
