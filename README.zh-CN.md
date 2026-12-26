@@ -58,6 +58,7 @@ Rayford Knowledge Atlas 是我的公开“输入-输出”知识图谱。它把�
 | 公共写作   | 研究哲学、反思、师生情谊写作                                                                                         | [浏览](https://github.com/rayford295/rayford-knowledge-atlas/tree/main/wiki/public-writing) |
 | 已发表论文 | 公开 PDF，文件名以年份开头                                                                                           | [浏览](https://github.com/rayford295/rayford-knowledge-atlas/tree/main/publications)        |
 | 博士旅程   | 里程碑、考核文件与反思                                                                                               | [浏览](https://github.com/rayford295/rayford-knowledge-atlas/tree/main/phd-journey)         |
+| 博士毕业后的求职 | 博士后与工业界研发机会、进度和申请材料 | [浏览](https://github.com/rayford295/rayford-knowledge-atlas/tree/main/career) |
 | 个人主页   | [Google Scholar](https://scholar.google.com/citations?user=B-fiSHwAAAAJ) · [学术主页](https://rayford295.github.io/) | —                                                                                           |
 
 ## 前端体验
@@ -113,6 +114,7 @@ rayford-knowledge-atlas/
 │   └── templates/            #   新笔记模板
 ├── publications/             # 已发表论文 PDF，文件名以年份开头
 ├── phd-journey/              # 博士里程碑、考核文件与反思
+├── career/                   # 博士毕业后的机会、进度和申请材料
 ├── raw/                      # 不可变的原始记录
 │   ├── papers/               #   论文与仓库元数据
 │   ├── public-writing/       #   公共写作完整备份

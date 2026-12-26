@@ -1,0 +1,25 @@
+# 机会与进度
+
+更新于 2026 年 12 月 25 日。完整机会和后续更新见[求职总览](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md)。
+
+## 博士后
+
+| 地区 | 机构或课题组 | 方向 |
+| --- | --- | --- |
+| 北京 | [北大计算机学院 唐浩组](https://ha0tang.github.io/) ✉️ | 生成式 AI、世界模型、具身智能 |
+| 北京 | [北大王选所 彭宇新组](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) ✉️ | 跨媒体检索、多模态大模型、细粒度视觉感知 |
+| 北京 | [清华人工智能学院 李一鸣组](https://yimingli-page.github.io/) ✉️ | 空间智能、视觉定位、空间记忆 |
+| 北京 | [清华电子系 李勇 FIB Lab](https://fi.ee.tsinghua.edu.cn/joinus/) ✉️ | 城市多模态模型、城市计算、智能体 |
+| 香港 | [港中文 MMLab](https://mmlab.ie.cuhk.edu.hk/join_us.html) ✉️ | 计算机视觉、深度学习、多模态推理 |
+| 广州 | [港科大（广州）刘浩组](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md#广州) ✉️ 🟢 | 智能体数据科学、城市大模型、极端天气与洪水 |
+| 深圳 | [清华 SIGS 李唯嘉组](https://www.sigs.tsinghua.edu.cn/lwj/list.htm) ✉️ 🟡 | 计算机视觉、城市遥感、多模态基础模型 |
+
+[完整博士后机会清单](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/POSTDOC_OPPORTUNITIES.md)
+
+## 工业界研发
+
+重点跟踪多模态模型、智能体、空间智能与 AI for Science 相关研发岗位。岗位要求、地点和招聘批次以对应公告为准。
+
+[工业界机会清单](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/INDUSTRY_OPPORTUNITIES.md) · [北京岗位](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/INDUSTRY_OPPORTUNITIES.md#beijing-北京)
+
+[返回求职目录](README.md)

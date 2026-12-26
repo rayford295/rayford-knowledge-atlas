@@ -58,6 +58,7 @@ The premise is simple: my papers will never outnumber the books, biographies, es
 | Public writing | Research philosophy, reflection, mentorship                                                                               | [Browse](https://github.com/rayford295/rayford-knowledge-atlas/tree/main/wiki/public-writing) |
 | Publications   | Published PDFs, filenames start with year                                                                                 | [Browse](https://github.com/rayford295/rayford-knowledge-atlas/tree/main/publications)        |
 | Ph.D. journey  | Doctoral milestones and reflections                                                                                       | [Browse](https://github.com/rayford295/rayford-knowledge-atlas/tree/main/phd-journey)         |
+| Post-Ph.D. career | Postdoctoral and industry research opportunities, progress, and application materials | [Browse](https://github.com/rayford295/rayford-knowledge-atlas/tree/main/career) |
 | Profiles       | [Google Scholar](https://scholar.google.com/citations?user=B-fiSHwAAAAJ) · [Main homepage](https://rayford295.github.io/) | —                                                                                             |
 
 ## Frontend Experience
@@ -113,6 +114,7 @@ rayford-knowledge-atlas/
 │   └── templates/            #   starter templates for new notes
 ├── publications/             # published PDFs, filenames start with year
 ├── phd-journey/              # doctoral milestones and reflections
+├── career/                   # post-Ph.D. opportunities, progress, and application materials
 ├── raw/                      # immutable source records
 │   ├── papers/               #   paper and repository metadata
 │   ├── public-writing/       #   mirrored public-writing backups

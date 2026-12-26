@@ -28,3 +28,5 @@ A living record of my doctoral journey in the Department of Geography at Texas A
 ## Notes
 
 This section will grow over time with reflections, decisions, and lessons from each stage of the journey.
+
+[Post-Ph.D. career](../career/README.md) tracks opportunities and application materials for the next stage.
