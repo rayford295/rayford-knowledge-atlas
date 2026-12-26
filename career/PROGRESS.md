@@ -7,7 +7,7 @@
 | 地区 | 机构或课题组 | 方向 |
 | --- | --- | --- |
 | 北京 | [北大计算机学院 唐浩组](https://ha0tang.github.io/) ✉️ | 生成式 AI、世界模型、具身智能 |
-| 北京 | [北大王选所 彭宇新组](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) ✉️ | 跨媒体检索、多模态大模型、细粒度视觉感知 |
+| 北京 | [北大王选所 彭宇新组](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) ✉️ 🔴 | 跨媒体检索、多模态大模型、细粒度视觉感知 |
 | 北京 | [清华人工智能学院 李一鸣组](https://yimingli-page.github.io/) ✉️ | 空间智能、视觉定位、空间记忆 |
 | 北京 | [清华电子系 李勇 FIB Lab](https://fi.ee.tsinghua.edu.cn/joinus/) ✉️ | 城市多模态模型、城市计算、智能体 |
 | 香港 | [港中文 MMLab](https://mmlab.ie.cuhk.edu.hk/join_us.html) ✉️ | 计算机视觉、深度学习、多模态推理 |
