@@ -10,7 +10,10 @@
 | 北京 | [北大王选所 彭宇新组](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) ✉️ 🔴 | 跨媒体检索、多模态大模型、细粒度视觉感知 |
 | 北京 | [清华人工智能学院 李一鸣组](https://yimingli-page.github.io/) ✉️ | 空间智能、视觉定位、空间记忆 |
 | 北京 | [清华电子系 李勇 FIB Lab](https://fi.ee.tsinghua.edu.cn/joinus/) ✉️ | 城市多模态模型、城市计算、智能体 |
+| 北京 | [清华 FIB Lab × Manifold AI 联合博士后](https://www.shenlanxueyuan.com/news/detail/148) | 科学世界模型与复杂系统模拟。第三方公告列基础年薪 60 万元起，2027 年名额及合同待遇待核实 |
 | 香港 | [港大韩凯组，Visual AI Lab](https://visual-ai.github.io/) ✉️ | 开放世界视觉、视觉基础模型、空间智能 |
+| 香港 | [港大电机电子工程系 徐京傲组](https://jingao-xu.info/openings/) | 高效视觉语言模型、跨传感器融合和无人机三维感知。主页列 1 个博后或研究助理教授名额 |
+| 香港 | [港科大计算机系 徐旦组](https://www.danxurgb.net/) | 多模态表征、二维和三维场景理解。主页列 2027 年春、秋两季博后机会 |
 | 香港 | [港中文 MMLab](https://mmlab.ie.cuhk.edu.hk/join_us.html) ✉️ | 计算机视觉、深度学习、多模态推理 |
 | 广州 | [港科大（广州）刘浩组](https://github.com/rayford295/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md#广州) ✉️ 🟢 | 智能体数据科学、城市大模型、极端天气与洪水 |
 | 深圳 | [北大深圳研究生院 袁粒组](https://yuanli2333.github.io/#join) ✉️ | 多模态学习、视频生成、AI for Science |
