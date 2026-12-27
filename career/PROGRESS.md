@@ -1,6 +1,6 @@
 # 机会与进度
 
-更新于 2026 年 12 月 25 日。完整机会和后续更新见[求职总览](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md)。
+更新于 2026 年 12 月 26 日。完整机会和后续更新见[求职总览](https://github.com/rayford295/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md)。
 
 ## 博士后
 
@@ -10,8 +10,10 @@
 | 北京 | [北大王选所 彭宇新组](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) ✉️ 🔴 | 跨媒体检索、多模态大模型、细粒度视觉感知 |
 | 北京 | [清华人工智能学院 李一鸣组](https://yimingli-page.github.io/) ✉️ | 空间智能、视觉定位、空间记忆 |
 | 北京 | [清华电子系 李勇 FIB Lab](https://fi.ee.tsinghua.edu.cn/joinus/) ✉️ | 城市多模态模型、城市计算、智能体 |
+| 香港 | [港大韩凯组，Visual AI Lab](https://visual-ai.github.io/) ✉️ | 开放世界视觉、视觉基础模型、空间智能 |
 | 香港 | [港中文 MMLab](https://mmlab.ie.cuhk.edu.hk/join_us.html) ✉️ | 计算机视觉、深度学习、多模态推理 |
-| 广州 | [港科大（广州）刘浩组](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md#广州) ✉️ 🟢 | 智能体数据科学、城市大模型、极端天气与洪水 |
+| 广州 | [港科大（广州）刘浩组](https://github.com/rayford295/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md#广州) ✉️ 🟢 | 智能体数据科学、城市大模型、极端天气与洪水 |
+| 深圳 | [北大深圳研究生院 袁粒组](https://yuanli2333.github.io/#join) ✉️ | 多模态学习、视频生成、AI for Science |
 | 深圳 | [清华 SIGS 李唯嘉组](https://www.sigs.tsinghua.edu.cn/lwj/list.htm) ✉️ 🟡 | 计算机视觉、城市遥感、多模态基础模型 |
 
 [完整博士后机会清单](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/POSTDOC_OPPORTUNITIES.md)
