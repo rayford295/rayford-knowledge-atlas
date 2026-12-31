@@ -11,6 +11,9 @@
 | 北京 | [清华人工智能学院 李一鸣组](https://yimingli-page.github.io/) ✉️ | 空间智能、视觉定位、空间记忆 |
 | 北京 | [清华电子系 李勇 FIB Lab](https://fi.ee.tsinghua.edu.cn/joinus/) ✉️ | 城市多模态模型、城市计算、智能体 |
 | 北京 | [清华 FIB Lab × Manifold AI 联合博士后](https://www.shenlanxueyuan.com/news/detail/148) ✉️ | 科学世界模型与复杂系统模拟。第三方公告列基础年薪 60 万元起，2027 年名额及合同待遇待核实 |
+| 北京 | [清华计算机系 朱文武组](https://www.cs.tsinghua.edu.cn/info/1116/3529.htm) ✉️ | 自演化世界模型、低空智能 |
+| 北京 | [清华软件学院 高跃组](https://www.thss.tsinghua.edu.cn/faculty/gaoyue.htm) ✉️ | 跨视角视觉感知、时空高阶关联建模 |
+| 北京 | [清华软件学院 丁贵广组](https://www.thss.tsinghua.edu.cn/info/1060/2227.htm) ✉️ | 多模态视觉基础模型、视觉语言动作模型 |
 | 香港 | [港大韩凯组，Visual AI Lab](https://visual-ai.github.io/) ✉️ | 开放世界视觉、视觉基础模型、空间智能 |
 | 香港 | [港大电机电子工程系 徐京傲组](https://jingao-xu.info/openings/) ✉️ | 高效视觉语言模型、跨传感器融合和无人机三维感知。主页列 1 个博后或研究助理教授名额 |
 | 香港 | [港科大计算机系 徐旦组](https://www.danxurgb.net/) ✉️ | 多模态表征、二维和三维场景理解。主页列 2027 年春、秋两季博后机会 |
