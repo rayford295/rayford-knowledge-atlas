@@ -1,5 +1,5 @@
 window.researchMapData = {
-  "generatedAt": "2026-12-28T21:05:51.048Z",
+  "generatedAt": "2026-12-31T19:56:34.917Z",
   "themes": [
     "All",
     "AI Alignment",
@@ -78,7 +78,7 @@ window.researchMapData = {
     "WeRead"
   ],
   "counts": {
-    "output": 33,
+    "output": 32,
     "input": 12,
     "question": 5
   },
@@ -138,7 +138,7 @@ window.researchMapData = {
       "metricLabel": "2 citations",
       "wikiPath": "wiki/papers/agentic-urban-digital-twins.md",
       "position": {
-        "x": 1158,
+        "x": 1330,
         "y": 116
       },
       "color": "#1d9a8a",
@@ -218,8 +218,8 @@ window.researchMapData = {
       "metricLabel": "4 commits",
       "wikiPath": "wiki/papers/arcgis-sam-tree-segmentation.md",
       "position": {
-        "x": 625,
-        "y": 867
+        "x": 780,
+        "y": 890
       },
       "color": "#2f8f6f",
       "radius": 35,
@@ -289,8 +289,8 @@ window.researchMapData = {
       "metricLabel": "Research Wiki",
       "wikiPath": "wiki/papers/beacon.md",
       "position": {
-        "x": 822,
-        "y": 499
+        "x": 969,
+        "y": 536
       },
       "color": "#d45d9c",
       "radius": 32,
@@ -351,8 +351,8 @@ window.researchMapData = {
       "metricLabel": "Research Wiki",
       "wikiPath": "wiki/papers/boiling-frog-effect.md",
       "position": {
-        "x": 895,
-        "y": 860
+        "x": 1050,
+        "y": 896
       },
       "color": "#2b8cbe",
       "radius": 32,
@@ -413,8 +413,8 @@ window.researchMapData = {
       "metricLabel": "28 citations",
       "wikiPath": "wiki/papers/covid-public-opinion-emotion.md",
       "position": {
-        "x": 1202,
-        "y": 1302
+        "x": 1308,
+        "y": 1200
       },
       "color": "#7488ff",
       "radius": 38,
@@ -502,8 +502,8 @@ window.researchMapData = {
       "metricLabel": "undefined commits",
       "wikiPath": "wiki/papers/crossviewgate.md",
       "position": {
-        "x": 819,
-        "y": 136
+        "x": 991,
+        "y": 172
       },
       "color": "#d96832",
       "radius": 32,
@@ -578,8 +578,8 @@ window.researchMapData = {
       "metricLabel": "61 commits",
       "wikiPath": "wiki/papers/damagearbiter.md",
       "position": {
-        "x": 1370,
-        "y": 468
+        "x": 1517,
+        "y": 496
       },
       "color": "#0f1f34",
       "radius": 42,
@@ -649,8 +649,8 @@ window.researchMapData = {
       "metricLabel": "Research Wiki",
       "wikiPath": "wiki/papers/debris-cast.md",
       "position": {
-        "x": 1265,
-        "y": 286
+        "x": 1327,
+        "y": 342
       },
       "color": "#d96832",
       "radius": 30,
@@ -725,8 +725,8 @@ window.researchMapData = {
       "metricLabel": "26 commits",
       "wikiPath": "wiki/papers/disastervlp.md",
       "position": {
-        "x": 1106,
-        "y": 678
+        "x": 1146,
+        "y": 711
       },
       "color": "#4b9dd5",
       "radius": 36,
@@ -783,8 +783,8 @@ window.researchMapData = {
       "metricLabel": "274 citations",
       "wikiPath": "wiki/papers/federated-covid-chest-xray.md",
       "position": {
-        "x": 1403,
-        "y": 272
+        "x": 1465,
+        "y": 300
       },
       "color": "#64c7ff",
       "radius": 44,
@@ -841,8 +841,8 @@ window.researchMapData = {
       "metricLabel": "0 citations",
       "wikiPath": "wiki/papers/freight-crash-spatial-inequities.md",
       "position": {
-        "x": 1426,
-        "y": 812
+        "x": 1626,
+        "y": 738
       },
       "color": "#e4a72a",
       "radius": 26,
@@ -917,8 +917,8 @@ window.researchMapData = {
       "metricLabel": "22 commits",
       "wikiPath": "wiki/papers/geolocator.md",
       "position": {
-        "x": 255,
-        "y": 696
+        "x": 295,
+        "y": 698
       },
       "color": "#d7a13b",
       "radius": 34,
@@ -988,8 +988,8 @@ window.researchMapData = {
       "metricLabel": "Research Wiki",
       "wikiPath": "wiki/papers/geoprobe.md",
       "position": {
-        "x": 407,
-        "y": 328
+        "x": 626,
+        "y": 349
       },
       "color": "#6c7bd9",
       "radius": 28,
@@ -1071,8 +1071,8 @@ window.researchMapData = {
       "metricLabel": "0 commits",
       "wikiPath": "wiki/papers/geosteward.md",
       "position": {
-        "x": 659,
-        "y": 312
+        "x": 878,
+        "y": 338
       },
       "color": "#00a5b5",
       "radius": 30,
@@ -1133,8 +1133,8 @@ window.researchMapData = {
       "metricLabel": "8 citations",
       "wikiPath": "wiki/papers/heat-stress-digital-twins.md",
       "position": {
-        "x": 958,
-        "y": 502
+        "x": 1105,
+        "y": 535
       },
       "color": "#ff6b5e",
       "radius": 30,
@@ -1196,8 +1196,8 @@ window.researchMapData = {
       "metricLabel": "Research Wiki",
       "wikiPath": "wiki/papers/hospital-visitation-flows.md",
       "position": {
-        "x": 1584,
-        "y": 313
+        "x": 1671,
+        "y": 405
       },
       "color": "#c0567a",
       "radius": 28,
@@ -1279,8 +1279,8 @@ window.researchMapData = {
       "metricLabel": "44 commits",
       "wikiPath": "wiki/papers/hyperlocal-disaster.md",
       "position": {
-        "x": 788,
-        "y": 316
+        "x": 850,
+        "y": 522
       },
       "color": "#157bc0",
       "radius": 38,
@@ -1336,8 +1336,8 @@ window.researchMapData = {
       "metricLabel": "0 citations",
       "wikiPath": "wiki/papers/low-rank-loss-functions.md",
       "position": {
-        "x": 1248,
-        "y": 1130
+        "x": 1439,
+        "y": 1028
       },
       "color": "#a579ff",
       "radius": 24,
@@ -1428,8 +1428,8 @@ window.researchMapData = {
       "metricLabel": "0 commits",
       "wikiPath": "wiki/papers/rapid.md",
       "position": {
-        "x": 1007,
-        "y": 680
+        "x": 1046,
+        "y": 716
       },
       "color": "#8ee06a",
       "radius": 38,
@@ -1504,8 +1504,8 @@ window.researchMapData = {
       "metricLabel": "0 commits",
       "wikiPath": "wiki/papers/rapidmap.md",
       "position": {
-        "x": 1011,
-        "y": 860
+        "x": 1304,
+        "y": 883
       },
       "color": "#5fc26a",
       "radius": 32,
@@ -1558,8 +1558,8 @@ window.researchMapData = {
       "metricLabel": "0 citations",
       "wikiPath": "wiki/papers/resilience-4d-urban-flood.md",
       "position": {
-        "x": 1245,
-        "y": 500
+        "x": 1392,
+        "y": 510
       },
       "color": "#36f1c7",
       "radius": 28,
@@ -1624,8 +1624,8 @@ window.researchMapData = {
       "metricLabel": "Research Wiki",
       "wikiPath": "wiki/papers/responsible-geoai.md",
       "position": {
-        "x": 528,
-        "y": 503
+        "x": 519,
+        "y": 522
       },
       "color": "#7a5cff",
       "radius": 34,
@@ -1696,8 +1696,8 @@ window.researchMapData = {
       "metricLabel": "106 commits",
       "wikiPath": "wiki/papers/satellite-to-street.md",
       "position": {
-        "x": 1125,
-        "y": 864
+        "x": 1438,
+        "y": 854
       },
       "color": "#b97a16",
       "radius": 40,
@@ -1760,8 +1760,8 @@ window.researchMapData = {
       "metricLabel": "4 citations",
       "wikiPath": "wiki/papers/tri-environmental-la-wildfire.md",
       "position": {
-        "x": 972,
-        "y": 138
+        "x": 1144,
+        "y": 170
       },
       "color": "#d96832",
       "radius": 34,
@@ -1833,8 +1833,8 @@ window.researchMapData = {
       "metricLabel": "Research Wiki",
       "wikiPath": "wiki/papers/urban-traffic-das.md",
       "position": {
-        "x": 1410,
-        "y": 648
+        "x": 1451,
+        "y": 676
       },
       "color": "#2e8b9a",
       "radius": 28,
@@ -1912,8 +1912,8 @@ window.researchMapData = {
       "metricLabel": "0 commits",
       "wikiPath": "wiki/papers/vgi-spatial-bias.md",
       "position": {
-        "x": 497,
-        "y": 868
+        "x": 651,
+        "y": 885
       },
       "color": "#9a7b4f",
       "radius": 30,
@@ -1973,8 +1973,8 @@ window.researchMapData = {
       "metricLabel": "Public Writing",
       "wikiPath": "wiki/public-writing/lei-zou-teaching-award-letter.md",
       "position": {
-        "x": 1265,
-        "y": 856
+        "x": 1191,
+        "y": 893
       },
       "color": "#f0a85a",
       "radius": 36,
@@ -2038,8 +2038,8 @@ window.researchMapData = {
       "metricLabel": "Public Writing",
       "wikiPath": "wiki/public-writing/research-philosophy-summary-zh.md",
       "position": {
-        "x": 1704,
-        "y": 583
+        "x": 1807,
+        "y": 748
       },
       "color": "#d48a5c",
       "radius": 34,
@@ -2103,8 +2103,8 @@ window.researchMapData = {
       "metricLabel": "Public Writing",
       "wikiPath": "wiki/public-writing/research-philosophy.md",
       "position": {
-        "x": 1600,
-        "y": 765
+        "x": 1612,
+        "y": 912
       },
       "color": "#b87333",
       "radius": 38,
@@ -2161,8 +2161,8 @@ window.researchMapData = {
       "metricLabel": "1346 notes",
       "wikiPath": "wiki/readings/1-23303928.md",
       "position": {
-        "x": 124,
-        "y": 314
+        "x": 351,
+        "y": 290
       },
       "color": "#ff6e4d",
       "radius": 48,
@@ -2219,8 +2219,8 @@ window.researchMapData = {
       "metricLabel": "301 notes",
       "wikiPath": "wiki/readings/10-25926862.md",
       "position": {
-        "x": 1129,
-        "y": 324
+        "x": 1191,
+        "y": 355
       },
       "color": "#ff6e4d",
       "radius": 38,
@@ -2282,8 +2282,8 @@ window.researchMapData = {
       "metricLabel": "290 notes",
       "wikiPath": "wiki/readings/11-3300200299.md",
       "position": {
-        "x": 690,
-        "y": 501
+        "x": 681,
+        "y": 524
       },
       "color": "#a88cff",
       "radius": 37,
@@ -2335,8 +2335,8 @@ window.researchMapData = {
       "metricLabel": "262 notes",
       "wikiPath": "wiki/readings/12-3300146170.md",
       "position": {
-        "x": 578,
-        "y": 685
+        "x": 617,
+        "y": 708
       },
       "color": "#ffd46a",
       "radius": 37,
@@ -2388,8 +2388,8 @@ window.researchMapData = {
       "metricLabel": "715 notes",
       "wikiPath": "wiki/readings/2-3300064301.md",
       "position": {
-        "x": 289,
-        "y": 498
+        "x": 280,
+        "y": 491
       },
       "color": "#9ad66d",
       "radius": 43,
@@ -2447,8 +2447,8 @@ window.researchMapData = {
       "metricLabel": "470 notes",
       "wikiPath": "wiki/readings/3-43993718.md",
       "position": {
-        "x": 129,
-        "y": 512
+        "x": 120,
+        "y": 558
       },
       "color": "#ff6e4d",
       "radius": 40,
@@ -2500,8 +2500,8 @@ window.researchMapData = {
       "metricLabel": "427 notes",
       "wikiPath": "wiki/readings/4-31230615.md",
       "position": {
-        "x": 386,
-        "y": 877
+        "x": 540,
+        "y": 894
       },
       "color": "#36f1c7",
       "radius": 39,
@@ -2553,8 +2553,8 @@ window.researchMapData = {
       "metricLabel": "348 notes",
       "wikiPath": "wiki/readings/5-3300118393.md",
       "position": {
-        "x": 529,
-        "y": 316
+        "x": 748,
+        "y": 336
       },
       "color": "#9ad66d",
       "radius": 38,
@@ -2606,8 +2606,8 @@ window.researchMapData = {
       "metricLabel": "340 notes",
       "wikiPath": "wiki/readings/6-24019296.md",
       "position": {
-        "x": 291,
-        "y": 307
+        "x": 510,
+        "y": 335
       },
       "color": "#9ad66d",
       "radius": 38,
@@ -2664,8 +2664,8 @@ window.researchMapData = {
       "metricLabel": "330 notes",
       "wikiPath": "wiki/readings/7-3300021861.md",
       "position": {
-        "x": 409,
-        "y": 504
+        "x": 399,
+        "y": 521
       },
       "color": "#ffd46a",
       "radius": 38,
@@ -2722,8 +2722,8 @@ window.researchMapData = {
       "metricLabel": "321 notes",
       "wikiPath": "wiki/readings/8-3300151174.md",
       "position": {
-        "x": 394,
-        "y": 690
+        "x": 434,
+        "y": 707
       },
       "color": "#a88cff",
       "radius": 38,
@@ -2775,8 +2775,8 @@ window.researchMapData = {
       "metricLabel": "320 notes",
       "wikiPath": "wiki/readings/9-3300045715.md",
       "position": {
-        "x": 403,
-        "y": 152
+        "x": 622,
+        "y": 173
       },
       "color": "#9ad66d",
       "radius": 38,
@@ -2826,8 +2826,8 @@ window.researchMapData = {
       "metricLabel": "Knowledge Questions",
       "wikiPath": "wiki/questions/ai-systems-human-judgment.md",
       "position": {
-        "x": 895,
-        "y": 680
+        "x": 935,
+        "y": 716
       },
       "color": "#a88cff",
       "radius": 38,
@@ -2873,8 +2873,8 @@ window.researchMapData = {
       "metricLabel": "Knowledge Questions",
       "wikiPath": "wiki/questions/biography-research-judgment.md",
       "position": {
-        "x": 751,
-        "y": 682
+        "x": 791,
+        "y": 705
       },
       "color": "#9ad66d",
       "radius": 34,
@@ -2924,8 +2924,8 @@ window.researchMapData = {
       "metricLabel": "Knowledge Questions",
       "wikiPath": "wiki/questions/founder-window-research-output.md",
       "position": {
-        "x": 757,
-        "y": 862
+        "x": 912,
+        "y": 900
       },
       "color": "#ffd46a",
       "radius": 36,
@@ -2975,8 +2975,8 @@ window.researchMapData = {
       "metricLabel": "Knowledge Questions",
       "wikiPath": "wiki/questions/human-evidence-disaster-ai.md",
       "position": {
-        "x": 954,
-        "y": 322
+        "x": 1017,
+        "y": 354
       },
       "color": "#f08bd6",
       "radius": 40,
@@ -3026,8 +3026,8 @@ window.researchMapData = {
       "metricLabel": "Knowledge Questions",
       "wikiPath": "wiki/questions/spatial-intelligence-public-infrastructure.md",
       "position": {
-        "x": 1243,
-        "y": 674
+        "x": 1284,
+        "y": 705
       },
       "color": "#64c7ff",
       "radius": 36,
@@ -3069,8 +3069,8 @@ window.researchMapData = {
       "metricLabel": "26 citations",
       "wikiPath": null,
       "position": {
-        "x": 1584,
-        "y": 139
+        "x": 1646,
+        "y": 231
       },
       "color": "#64c7ff",
       "radius": 36.23764683262268,
@@ -3115,8 +3115,8 @@ window.researchMapData = {
       "metricLabel": "5 citations",
       "wikiPath": null,
       "position": {
-        "x": 1523,
-        "y": 481
+        "x": 1670,
+        "y": 573
       },
       "color": "#64c7ff",
       "radius": 29.366563145999496,
@@ -3156,52 +3156,11 @@ window.researchMapData = {
       "metricLabel": "3 citations",
       "wikiPath": null,
       "position": {
-        "x": 1117,
-        "y": 500
+        "x": 1264,
+        "y": 531
       },
       "color": "#64c7ff",
       "radius": 28.156921938165304,
-      "displayKind": "Research Output"
-    },
-    {
-      "id": "scholar-engaging-communities-energizing-futures-a-framework-for-geotherm",
-      "kind": "output",
-      "source": "Google Scholar",
-      "shortTitle": "Engaging Communities...",
-      "title": "Engaging Communities, Energizing Futures — A Framework for Geothermal Awareness and Acceptance",
-      "year": 2026,
-      "venue": "AGU 2026 Fall Meeting, San Francisco, CA, United States, December 7–11, 2026… , 2026",
-      "type": "Scholar Output",
-      "status": "Indexed",
-      "authors": "Ting Chen, Yifan Yang, Lei Zou, Christian Brannstrom, Randy Harsuko, Nori ...",
-      "summary": "A Google Scholar-indexed research output from Yifan Yang's public profile. It keeps collaborative and non-first-author work visible in the same output layer as the curated paper pages.",
-      "impact": "This node prevents the atlas from becoming only a first-author publication list. It treats collaborative scholarship as part of the public output trail.",
-      "themes": [
-        "Spatial Intelligence"
-      ],
-      "methods": [
-        "Spatial Intelligence"
-      ],
-      "links": [
-        {
-          "label": "Scholar Profile",
-          "url": "https://scholar.google.com/citations?user=B-fiSHwAAAAJ"
-        }
-      ],
-      "connections": [],
-      "repository": null,
-      "metrics": {
-        "citations": 0
-      },
-      "role": "collaborative output",
-      "metricLabel": "0 citations",
-      "wikiPath": null,
-      "position": {
-        "x": 1426,
-        "y": 972
-      },
-      "color": "#64c7ff",
-      "radius": 24,
       "displayKind": "Research Output"
     }
   ]

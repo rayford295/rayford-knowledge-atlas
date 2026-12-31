@@ -15,8 +15,8 @@
   ],
   "metrics": {
     "citations": {
-      "all": 472,
-      "since2019": 458
+      "all": 474,
+      "since2019": 460
     },
     "hIndex": {
       "all": 8,
@@ -71,13 +71,6 @@
       "year": 2025
     },
     {
-      "title": "Towards Agentic Urban Digital Twins (AUDiTs): advancing new urban science through Human-AI co-learning agents",
-      "authors": "X Ye, W Gong, Y Yang, L Zou, Z Tu, X Huang, Z Li, H Ning, L Wu",
-      "venue": "Urban Informatics 5 (1), 9 , 2026",
-      "citations": 11,
-      "year": 2026
-    },
-    {
       "title": "Integrating earth observation data into the tri-environmental evaluation of the economic cost of natural disasters: a case study of 2025 LA wildfire",
       "authors": "Z Li, H Li, Y Yang, S Wang, Y Zhu",
       "venue": "International Journal of Applied Earth Observation and Geoinformation , 2026",
@@ -85,17 +78,24 @@
       "year": 2026
     },
     {
-      "title": "DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery",
-      "authors": "Y Yang, L Zou, W Gong, K Fu, Z Li, S Wang, B Zhou, H Cai, H Tian",
-      "venue": "arXiv preprint arXiv:2603.14837 , 2026",
-      "citations": 7,
+      "title": "Towards Agentic Urban Digital Twins (AUDiTs): advancing new urban science through Human-AI co-learning agents",
+      "authors": "X Ye, W Gong, Y Yang, L Zou, Z Tu, X Huang, Z Li, H Ning, L Wu",
+      "venue": "Urban Informatics 5 (1), 9 , 2026",
+      "citations": 10,
       "year": 2026
     },
     {
       "title": "RAPID: A Reproducible Multi-Agent Pipeline for Interpretable Disaster Damage Assessment from Satellite and Street-View Imagery",
       "authors": "Y Yang, W Gong, K Zhang, L Zou, Z Tu, H Li, Z Li, X Ye",
       "venue": "The 34th ACM International Conference on Advances in Geographic Information… , 2026",
-      "citations": 5,
+      "citations": 7,
+      "year": 2026
+    },
+    {
+      "title": "DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery",
+      "authors": "Y Yang, L Zou, W Gong, K Fu, Z Li, S Wang, B Zhou, H Cai, H Tian",
+      "venue": "arXiv preprint arXiv:2603.14837 , 2026",
+      "citations": 7,
       "year": 2026
     },
     {
@@ -141,6 +141,13 @@
       "year": 2026
     },
     {
+      "title": "GeoProbe: layer-wise probing of core geospatial concepts in large language models",
+      "authors": "B Zhou, J Wang, Y Yang, L Zou, Y Kang, X Huang",
+      "venue": "International Journal of Geographical Information Science, 1-27 , 2026",
+      "citations": 1,
+      "year": 2026
+    },
+    {
       "title": "When Satellite and Street Views Disagree: Cross-View Complementarity in Disaster Damage Assessment",
       "authors": "Y Yang, L Zou",
       "venue": "Proceedings of the 5th ACM SIGSPATIAL International Workshop on Searching… , 2026",
@@ -160,15 +167,8 @@
       "venue": "Journal of Transport Geography 138, 104901 , 2027",
       "citations": 0,
       "year": 2027
-    },
-    {
-      "title": "Engaging Communities, Energizing Futures — A Framework for Geothermal Awareness and Acceptance",
-      "authors": "Ting Chen, Yifan Yang, Lei Zou, Christian Brannstrom, Randy Harsuko, Nori ...",
-      "venue": "AGU 2026 Fall Meeting, San Francisco, CA, United States, December 7–11, 2026… , 2026",
-      "citations": 0,
-      "year": 2026
     }
   ],
   "status": "ok",
-  "fetchedAt": "2026-12-24T06:16:27.257Z"
+  "fetchedAt": "2026-12-31T19:56:32.092Z"
 }
