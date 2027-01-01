@@ -1,6 +1,6 @@
 # 机会与进度
 
-更新于 2026 年 12 月 28 日。完整机会和后续更新见[求职总览](https://github.com/rayford295/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md)。
+更新于 2027 年 1 月 1 日。完整机会和后续更新见[求职总览](https://github.com/rayford295/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md)。
 
 ## 博士后
 
@@ -21,6 +21,8 @@
 | 广州 | [港科大（广州）刘浩组](https://github.com/rayford295/awesome-autonomous-geoai/blob/main/CAREER_OVERVIEW_ZH.md#广州) ✉️ 🟢 | 智能体数据科学、城市大模型、极端天气与洪水 |
 | 深圳 | [北大深圳研究生院 袁粒组](https://yuanli2333.github.io/#join) ✉️ | 多模态学习、视频生成、AI for Science |
 | 深圳 | [清华 SIGS 李唯嘉组](https://www.sigs.tsinghua.edu.cn/lwj/list.htm) ✉️ 🟡 | 计算机视觉、城市遥感、多模态基础模型 |
+
+北大 2027 年第一批博雅博士后已开放申请，2 月 28 日截止。
 
 [北大博士后申请流程](PKU_POSTDOC.md) · [完整博士后机会清单](https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai/blob/main/POSTDOC_OPPORTUNITIES.md)
 
